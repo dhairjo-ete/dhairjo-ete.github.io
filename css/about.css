@@ -1,0 +1,205 @@
+.about-section {
+    min-height: auto;
+    padding: 40px 10%;
+    background-color: #d4e1db;
+    display: flex;
+    align-items: center;
+    color: #083335;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+/* ===== ANIMATION: Title floats in from bottom-right ===== */
+.section-title {
+    background-color: white;
+    padding: 8px 15px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #083335;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    display: inline-block;
+    
+    /* Animation */
+    opacity: 0;
+    transform: translate(50px, 50px);
+    animation: floatInFromBottomRight 1.2s ease-out forwards;
+    animation-delay: 0.2s;
+}
+
+.line-decoration {
+    width: 40px;
+    height: 2px;
+    background-color: #083335;
+    margin-left: 20px;
+    margin-right: 20px;
+    position: relative;
+    
+    /* Animation */
+    opacity: 0;
+    transform: translateX(50px);
+    animation: slideInFromRight 0.8s ease-out forwards;
+    animation-delay: 0.2s;
+}
+
+.line-decoration::after {
+    content: '';
+    position: absolute;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 4px;
+    background-color: #083335;
+    border-radius: 50%;
+    
+    /* Animation */
+    opacity: 0;
+    animation: fadeIn 0.5s ease-out forwards;
+    animation-delay: 1s;
+}
+
+/* ===== ABOUT CONTENT (Slides from Left) ===== */
+.about-content {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+    max-width: 1200px;
+    margin-left: 20px;
+    margin-right: 20px;
+    color: #2c4a4a;
+    
+    /* Animation */
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: slideInFromLeft 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+
+.about-content p {
+    margin-bottom: 0;
+}
+
+/* ===== KEYFRAME ANIMATIONS ===== */
+
+/* Title: Float in from bottom-right */
+@keyframes floatInFromBottomRight {
+    0% {
+        opacity: 0;
+        transform: translate(50px, 50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(0, 0);
+    }
+}
+
+/* Line decoration: Slide in from right */
+@keyframes slideInFromRight {
+    0% {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Content: Slide in from left */
+@keyframes slideInFromLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Simple fade in for small elements */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* ===== ABOUT RESPONSIVE ===== */
+@media (max-width: 1200px) {
+    .about-section {
+        padding: 40px 8%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .about-section {
+        padding: 40px 6%;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-section {
+        padding: 35px 5%;
+        min-height: auto;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 25px;
+    }
+
+    .line-decoration {
+        margin-right: 0;
+        margin-bottom: 8px;
+        width: 40px;
+    }
+
+    .section-title {
+        font-size: 20px;
+        padding: 6px 12px;
+    }
+
+    .about-content {
+        font-size: 14px;
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-section {
+        padding: 25px 4%;
+    }
+
+    .section-header {
+        margin-bottom: 18px;
+    }
+
+    .section-title {
+        font-size: 16px;
+        padding: 5px 10px;
+    }
+
+    .about-content {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+}

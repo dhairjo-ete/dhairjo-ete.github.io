@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bhismodev Saha Dhairjo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header id="header">
+    <nav class="navbar">
+        <div class="logo">
+            <span class="line1">Bhismodev Saha</span> 
+            <span class="line2">Dhairjo</span>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" data-section="home" class="active">Home</a></li>
+            <li><a href="#about" data-section="about">Bio</a></li>
+            <li><a href="#education" data-section="education">Academic</a></li>
+            <li><a href="#skills" data-section="skills">Skills</a></li>
+            <li><a href="#projects" data-section="projects">Projects</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Dynamic Content -->
+<main id="app">
+    <div class="loader">
+        <div class="loader-spinner"></div>
+        <p>Loading portfolio...</p>
+    </div>
+</main>
+
+<!-- ============================= -->
+<!-- FOOTER CONTACT SECTION -->
+<!-- ============================= -->
+<footer class="footer" id="contact">
+
+    <div class="footer-container">
+
+        <!-- LEFT SIDE -->
+        <div class="footer-left">
+            <h2>Contact Me</h2>
+            <p>Open to research and innovative electronics and semiconductor projects.
+               Feel free to send a message.
+            </p>
+
+            <!-- Formspree Contact Form -->
+            <form id="contact-form" action="https://formspree.io/f/xpqjjknr" method="POST">
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Enter your question here" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+
+        <!-- MIDDLE -->
+        <div class="footer-middle">
+            <h2>Contact Info</h2>
+            <p><strong>Email:</strong> bs.dhairjo@gmail.com</p>
+            <p><strong>Phone:</strong> +8801709441586</p>
+            <p><strong>Location:</strong> Rajshahi, Bangladesh</p>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="footer-right">
+            <h2>Follow Me</h2>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/bhismodevsaha/"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/dhairjo-ete"><i class="fab fa-github"></i></a>
+                <a href="https://www.facebook.com/b.s.dhairjo"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/_bhismo_/"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+    <div class="footer-bottom">
+        © 2026 | Bhismodev Saha Dhairjo | All Rights Reserved
+    </div>
+
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

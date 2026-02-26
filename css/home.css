@@ -1,0 +1,274 @@
+/* ============================= */
+/* HERO SECTION */
+/* ============================= */
+.hero {
+    background: #083335;
+    min-height: 10vh;
+    display: flex;
+    align-items: center;
+    padding-top: 50px;
+    padding-left: 18%;
+    padding-right: 5%;
+    width: 100%;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* LEFT TEXT */
+.hero-text {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.hero-text h4 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero-text h3 {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    color: white;
+}
+
+#typing {
+    color: white;
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 0.8;
+    border-right: 3px solid white;
+    padding-right: 3px;
+    animation: blink 0.8s step-end infinite;
+    display: inline-block;
+    min-height: 1.2rem;
+}
+
+/* RIGHT IMAGE */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    margin-left: 25px;
+    padding-right: 15%;
+}
+
+.hero-image img {
+    display: block;
+    max-height: 580px;
+    transform: translateY(10px);
+    transition: transform 1.5s ease-out;
+    border-radius: 0 0 100px 100px;
+    -webkit-mask-image: linear-gradient(to bottom, 
+        black 70%, 
+        rgba(0,0,0,0.6) 85%, 
+        transparent 80%);
+    mask-image: linear-gradient(to bottom, 
+        black 70%, 
+        rgba(0,0,0,0.6) 95%, 
+        transparent 100%);
+}
+
+.hero-image img:hover {
+    transform: translateY(0);
+}
+
+/* ===== HOME RESPONSIVE ===== */
+@media (max-width: 1200px) {
+    .hero {
+        padding-left: 12%;
+        padding-right: 5%;
+    }
+
+    .hero-image {
+        padding-right: 5%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .hero {
+        padding-left: 10%;
+        padding-right: 4%;
+    }
+
+    .hero-image {
+        padding-right: 3%;
+        margin-left: 15px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 100px 4% 30px 4%;
+        min-height: auto;
+        align-items: flex-start;
+    }
+
+    .hero-container {
+        flex-direction: row;
+        gap: 15px;
+        align-items: flex-start;
+        min-height: auto;
+    }
+
+    .hero-text {
+        flex: 1;
+        margin-right: 0;
+        margin-bottom: 0;
+        text-align: left;
+        padding-top: 10px;
+        min-width: 0;
+    }
+
+    .hero-text h4 {
+        font-size: 1rem;
+        margin-bottom: 10px;
+        font-weight: 500;
+        opacity: 0.9;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+        margin-bottom: 15px;
+        font-weight: 700;
+    }
+
+    .hero-text h3 {
+        font-size: 1rem;
+        margin-bottom: 20px;
+        font-weight: 400;
+    }
+
+    #typing {
+        font-size: 1rem;
+        min-height: 1.2rem;
+        border-right: 2px solid white;
+        padding-right: 3px;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+        margin-top: 15px;
+    }
+
+    .hero-image {
+        flex: 0 0 48%;
+        margin-left: 0;
+        padding-right: 0;
+        justify-content: flex-end;
+        align-items: flex-end;
+        min-height: auto;
+        padding-bottom: 0;
+    }
+
+    .hero-image img {
+        max-height: 450px;
+        width: 100%;
+        object-fit: contain;
+        -webkit-mask-image: linear-gradient(to bottom, 
+            black 70%, 
+            rgba(0,0,0,0.6) 85%, 
+            transparent 80%);
+        mask-image: linear-gradient(to bottom, 
+            black 70%, 
+            rgba(0,0,0,0.6) 95%, 
+            transparent 100%);
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 90px 3% 20px 3%;
+        align-items: flex-start;
+        min-height: auto;
+    }
+
+    .hero-container {
+        flex-direction: row;
+        gap: 10px;
+        align-items: flex-start;
+        min-height: auto;
+    }
+
+    .hero-text {
+        flex: 1;
+        margin-right: 0;
+        text-align: left;
+        padding-top: 5px;
+        min-width: 0;
+    }
+
+    .hero-text h4 {
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+        font-weight: 500;
+    }
+
+    .hero-text h1 {
+        font-size: 1.6rem;
+        line-height: 1.2;
+        margin-bottom: 12px;
+        font-weight: 700;
+    }
+
+    .hero-text h3 {
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+        font-weight: 400;
+    }
+
+    #typing {
+        font-size: 0.9rem;
+        min-height: 1.1rem;
+        border-right: 2px solid white;
+        line-height: 1.1;
+        padding-right: 3px;
+    }
+    
+    .btn {
+        padding: 9px 18px;
+        font-size: 0.85rem;
+        margin-top: 12px;
+    }
+
+    .hero-image {
+        flex: 0 0 45%;
+        margin-left: 0;
+        padding-right: 0;
+        justify-content: flex-end;
+        align-items: flex-end;
+    }
+
+    .hero-image img {
+        max-height: 400px;
+        width: 100%;
+        object-fit: contain;
+        -webkit-mask-image: linear-gradient(to bottom, 
+            black 70%, 
+            rgba(0,0,0,0.6) 85%, 
+            transparent 80%);
+        mask-image: linear-gradient(to bottom, 
+            black 70%, 
+            rgba(0,0,0,0.6) 95%, 
+            transparent 100%);
+    }
+}
